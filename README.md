@@ -42,7 +42,7 @@ payouts server, its security group and its disks were created by hand in the con
 | The agents and CLAUDE.md in the repo | ![agents](02-agents-and-claude-md.png) |
 | The inventory with the cost per month and the total | ![inventory](03-inventory-cost-partA.png) |
 | The inventory with the cost per month and the total | ![inventory](03-inventory-cost-partB.png) |
-| The risks and my decision | ![decision](05-surprises-and-decision.png) |
+| The risks and my decision | ![decision](05-surprise-and-decision.png) |
 
 ## How it works
 1. NovaPay runs in an AWS account, deployed by one CloudFormation stack, plus resources created by hand.
