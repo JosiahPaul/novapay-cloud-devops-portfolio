@@ -5,7 +5,7 @@
 A payments platform deployed in my own AWS account, in an engagement based on a real fintech scenario. I audited what really exists in
 the account, what is managed as code and what it costs, directing a team of AI agents (Claude Code), read only.
 
-![Solution architecture](07-Architecture.png)
+![Solution architecture](Solution Architect.png)
 
 ## The problem
 The engineering lead's rule: "If it isn't in code, it doesn't exist." The question: what is really in this account,
